@@ -20,7 +20,6 @@ A BCA major-project prototype using a synthetic daily stationery-sales dataset f
 - `outputs/tables/`: generated CSV summaries, test predictions, metrics, forecast and recommendations
 - `outputs/cleaned_sales_with_features.csv`: cleaned dataset
 - `app.py`: Streamlit dashboard
-- `report/`: editable report draft
 
 ## Run locally (macOS / VS Code)
 Python 3.11 or newer is recommended. Use the same Python interpreter for installing dependencies and running the scripts. Open this folder (the folder containing `app.py`) in VS Code, then run these commands in its integrated terminal, one at a time:
@@ -41,7 +40,7 @@ The forecasting step can take around 30 seconds on the test environment. Keep th
 
 ## Upload to GitHub
 1. Create a new repository on GitHub.
-2. Upload the **contents of this project folder**, not the ZIP file and not an extra enclosing folder. At the repository's top level you should see `app.py`, `requirements.txt`, `README.md`, `data/`, `src/`, `outputs/`, and `report/`.
+2. Upload the **contents of this project folder**, not the ZIP file and not an extra enclosing folder. At the repository's top level you should see `app.py`, `requirements.txt`, `README.md`, `data/`, `src/`, and `outputs/`. The academic report is maintained separately for university submission and is not included in this repository.
 3. Do not upload `.venv/`, personal credentials, or secrets.
 
 ## Deploy with Streamlit Community Cloud
