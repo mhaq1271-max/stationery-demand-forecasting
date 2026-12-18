@@ -1,0 +1,751 @@
+Date,Item,Category,Forecast_Quantity
+2026-01-01,A4 paper ream,Office Supplies,1.1565238642521574
+2026-01-02,A4 paper ream,Office Supplies,1.3486583601569164
+2026-01-03,A4 paper ream,Office Supplies,1.1413952234086122
+2026-01-04,A4 paper ream,Office Supplies,0.642844873983145
+2026-01-05,A4 paper ream,Office Supplies,1.085059611338891
+2026-01-06,A4 paper ream,Office Supplies,1.2061318599066013
+2026-01-07,A4 paper ream,Office Supplies,1.4514617963862395
+2026-01-08,A4 paper ream,Office Supplies,1.5048431320740323
+2026-01-09,A4 paper ream,Office Supplies,1.6767486607627735
+2026-01-10,A4 paper ream,Office Supplies,1.7229053423428424
+2026-01-11,A4 paper ream,Office Supplies,0.9893422619047623
+2026-01-12,A4 paper ream,Office Supplies,1.6304187938331076
+2026-01-13,A4 paper ream,Office Supplies,1.6506402935717897
+2026-01-14,A4 paper ream,Office Supplies,1.42405948377072
+2026-01-15,A4 paper ream,Office Supplies,1.53921959083703
+2026-01-16,A4 paper ream,Office Supplies,1.4820887352210237
+2026-01-17,A4 paper ream,Office Supplies,1.7456222420053062
+2026-01-18,A4 paper ream,Office Supplies,1.0951755952380957
+2026-01-19,A4 paper ream,Office Supplies,1.4288816504209647
+2026-01-20,A4 paper ream,Office Supplies,1.7310824238612355
+2026-01-21,A4 paper ream,Office Supplies,1.7486551840360627
+2026-01-22,A4 paper ream,Office Supplies,1.6206328440371678
+2026-01-23,A4 paper ream,Office Supplies,1.5396188192305682
+2026-01-24,A4 paper ream,Office Supplies,1.7804312214334357
+2026-01-25,A4 paper ream,Office Supplies,0.9814896616541354
+2026-01-26,A4 paper ream,Office Supplies,1.9180316634100254
+2026-01-27,A4 paper ream,Office Supplies,1.8692034530900385
+2026-01-28,A4 paper ream,Office Supplies,1.7713565457603242
+2026-01-29,A4 paper ream,Office Supplies,1.9302913906792174
+2026-01-30,A4 paper ream,Office Supplies,1.872930195357363
+2026-01-01,Answer sheet pack,Exam Supplies,7.301993454433398
+2026-01-02,Answer sheet pack,Exam Supplies,7.94783455606869
+2026-01-03,Answer sheet pack,Exam Supplies,8.437295782917609
+2026-01-04,Answer sheet pack,Exam Supplies,2.910198412698413
+2026-01-05,Answer sheet pack,Exam Supplies,7.415111261273475
+2026-01-06,Answer sheet pack,Exam Supplies,6.517050365568994
+2026-01-07,Answer sheet pack,Exam Supplies,6.960327719450939
+2026-01-08,Answer sheet pack,Exam Supplies,8.505349418088354
+2026-01-09,Answer sheet pack,Exam Supplies,8.289788455982848
+2026-01-10,Answer sheet pack,Exam Supplies,8.228386568658568
+2026-01-11,Answer sheet pack,Exam Supplies,4.184957386363638
+2026-01-12,Answer sheet pack,Exam Supplies,8.639891018611847
+2026-01-13,Answer sheet pack,Exam Supplies,8.492470379712515
+2026-01-14,Answer sheet pack,Exam Supplies,8.110175411064857
+2026-01-15,Answer sheet pack,Exam Supplies,8.1658864581611
+2026-01-16,Answer sheet pack,Exam Supplies,7.998894839642976
+2026-01-17,Answer sheet pack,Exam Supplies,8.32196368793297
+2026-01-18,Answer sheet pack,Exam Supplies,3.6694940476190476
+2026-01-19,Answer sheet pack,Exam Supplies,8.7889046629982
+2026-01-20,Answer sheet pack,Exam Supplies,8.271570992687568
+2026-01-21,Answer sheet pack,Exam Supplies,8.039457942918494
+2026-01-22,Answer sheet pack,Exam Supplies,7.988996322568632
+2026-01-23,Answer sheet pack,Exam Supplies,8.008135776555763
+2026-01-24,Answer sheet pack,Exam Supplies,8.30823749616619
+2026-01-25,Answer sheet pack,Exam Supplies,3.8575589514652022
+2026-01-26,Answer sheet pack,Exam Supplies,8.449045017832152
+2026-01-27,Answer sheet pack,Exam Supplies,8.16128569076672
+2026-01-28,Answer sheet pack,Exam Supplies,7.968636329982798
+2026-01-29,Answer sheet pack,Exam Supplies,8.136488549884884
+2026-01-30,Answer sheet pack,Exam Supplies,8.09428803236155
+2026-01-01,Ball pen pack (5),Pens & Pencils,9.594895121536009
+2026-01-02,Ball pen pack (5),Pens & Pencils,7.278010596227675
+2026-01-03,Ball pen pack (5),Pens & Pencils,9.332580479296826
+2026-01-04,Ball pen pack (5),Pens & Pencils,4.007682733932733
+2026-01-05,Ball pen pack (5),Pens & Pencils,8.379075622902823
+2026-01-06,Ball pen pack (5),Pens & Pencils,8.33349850519172
+2026-01-07,Ball pen pack (5),Pens & Pencils,7.801585683522632
+2026-01-08,Ball pen pack (5),Pens & Pencils,8.674931287555902
+2026-01-09,Ball pen pack (5),Pens & Pencils,8.480743987543914
+2026-01-10,Ball pen pack (5),Pens & Pencils,9.108917745466291
+2026-01-11,Ball pen pack (5),Pens & Pencils,4.208364552114553
+2026-01-12,Ball pen pack (5),Pens & Pencils,8.774770499955668
+2026-01-13,Ball pen pack (5),Pens & Pencils,8.66122772243135
+2026-01-14,Ball pen pack (5),Pens & Pencils,8.622710805104086
+2026-01-15,Ball pen pack (5),Pens & Pencils,8.056818176038677
+2026-01-16,Ball pen pack (5),Pens & Pencils,8.309408586487187
+2026-01-17,Ball pen pack (5),Pens & Pencils,8.447331270284268
+2026-01-18,Ball pen pack (5),Pens & Pencils,4.113756868131867
+2026-01-19,Ball pen pack (5),Pens & Pencils,8.862307511555182
+2026-01-20,Ball pen pack (5),Pens & Pencils,8.5187749609202
+2026-01-21,Ball pen pack (5),Pens & Pencils,8.321171144104333
+2026-01-22,Ball pen pack (5),Pens & Pencils,8.453113967190255
+2026-01-23,Ball pen pack (5),Pens & Pencils,8.083054852736637
+2026-01-24,Ball pen pack (5),Pens & Pencils,8.395302464931188
+2026-01-25,Ball pen pack (5),Pens & Pencils,3.9405277014652
+2026-01-26,Ball pen pack (5),Pens & Pencils,8.828327952595465
+2026-01-27,Ball pen pack (5),Pens & Pencils,8.63097780052848
+2026-01-28,Ball pen pack (5),Pens & Pencils,8.462585007336685
+2026-01-29,Ball pen pack (5),Pens & Pencils,8.31504802366764
+2026-01-30,Ball pen pack (5),Pens & Pencils,8.097020427602947
+2026-01-01,Black gel pen,Pens & Pencils,25.593367135226096
+2026-01-02,Black gel pen,Pens & Pencils,25.246748020175765
+2026-01-03,Black gel pen,Pens & Pencils,24.905637851731598
+2026-01-04,Black gel pen,Pens & Pencils,13.63160218253968
+2026-01-05,Black gel pen,Pens & Pencils,24.922219981646386
+2026-01-06,Black gel pen,Pens & Pencils,24.277925521537775
+2026-01-07,Black gel pen,Pens & Pencils,23.762543395688986
+2026-01-08,Black gel pen,Pens & Pencils,22.79384743867294
+2026-01-09,Black gel pen,Pens & Pencils,23.711836803378148
+2026-01-10,Black gel pen,Pens & Pencils,23.143108368347345
+2026-01-11,Black gel pen,Pens & Pencils,12.0021378968254
+2026-01-12,Black gel pen,Pens & Pencils,18.79792359628039
+2026-01-13,Black gel pen,Pens & Pencils,19.830156685387855
+2026-01-14,Black gel pen,Pens & Pencils,18.84551024007618
+2026-01-15,Black gel pen,Pens & Pencils,21.31133816742246
+2026-01-16,Black gel pen,Pens & Pencils,21.938767371682495
+2026-01-17,Black gel pen,Pens & Pencils,21.926483422500887
+2026-01-18,Black gel pen,Pens & Pencils,9.284781746031745
+2026-01-19,Black gel pen,Pens & Pencils,19.24578210004736
+2026-01-20,Black gel pen,Pens & Pencils,19.413216237570275
+2026-01-21,Black gel pen,Pens & Pencils,19.741550334029363
+2026-01-22,Black gel pen,Pens & Pencils,20.887154600911796
+2026-01-23,Black gel pen,Pens & Pencils,22.048601962411187
+2026-01-24,Black gel pen,Pens & Pencils,22.86281167851664
+2026-01-25,Black gel pen,Pens & Pencils,9.33919642857143
+2026-01-26,Black gel pen,Pens & Pencils,19.728662613571746
+2026-01-27,Black gel pen,Pens & Pencils,19.898377849100857
+2026-01-28,Black gel pen,Pens & Pencils,20.52046489626263
+2026-01-29,Black gel pen,Pens & Pencils,20.905695296146558
+2026-01-30,Black gel pen,Pens & Pencils,21.411313363901755
+2026-01-01,Blue gel pen,Pens & Pencils,40.538943452380934
+2026-01-02,Blue gel pen,Pens & Pencils,42.958502435064936
+2026-01-03,Blue gel pen,Pens & Pencils,41.93493055555553
+2026-01-04,Blue gel pen,Pens & Pencils,23.449449404761914
+2026-01-05,Blue gel pen,Pens & Pencils,37.72448660714286
+2026-01-06,Blue gel pen,Pens & Pencils,37.60958400974026
+2026-01-07,Blue gel pen,Pens & Pencils,38.101001082251074
+2026-01-08,Blue gel pen,Pens & Pencils,40.21296626984126
+2026-01-09,Blue gel pen,Pens & Pencils,40.61244047619046
+2026-01-10,Blue gel pen,Pens & Pencils,40.370176091269826
+2026-01-11,Blue gel pen,Pens & Pencils,21.350560515873017
+2026-01-12,Blue gel pen,Pens & Pencils,36.327518262987006
+2026-01-13,Blue gel pen,Pens & Pencils,36.15636656746031
+2026-01-14,Blue gel pen,Pens & Pencils,34.70693610209234
+2026-01-15,Blue gel pen,Pens & Pencils,36.9666946248196
+2026-01-16,Blue gel pen,Pens & Pencils,37.17774305555555
+2026-01-17,Blue gel pen,Pens & Pencils,37.23435019841269
+2026-01-18,Blue gel pen,Pens & Pencils,18.647604166666664
+2026-01-19,Blue gel pen,Pens & Pencils,35.07689326298702
+2026-01-20,Blue gel pen,Pens & Pencils,36.52401785714285
+2026-01-21,Blue gel pen,Pens & Pencils,37.03165178571428
+2026-01-22,Blue gel pen,Pens & Pencils,37.759907332251075
+2026-01-23,Blue gel pen,Pens & Pencils,38.005892857142854
+2026-01-24,Blue gel pen,Pens & Pencils,37.58806953463205
+2026-01-25,Blue gel pen,Pens & Pencils,18.73264136904762
+2026-01-26,Blue gel pen,Pens & Pencils,33.77418357683983
+2026-01-27,Blue gel pen,Pens & Pencils,35.914706439393925
+2026-01-28,Blue gel pen,Pens & Pencils,35.175748106060595
+2026-01-29,Blue gel pen,Pens & Pencils,36.02590773809523
+2026-01-30,Blue gel pen,Pens & Pencils,36.52202876984127
+2026-01-01,Chart paper,Art & Craft,8.13488428587329
+2026-01-02,Chart paper,Art & Craft,7.917461643066497
+2026-01-03,Chart paper,Art & Craft,8.175851208691595
+2026-01-04,Chart paper,Art & Craft,4.393007981601732
+2026-01-05,Chart paper,Art & Craft,8.779371816617488
+2026-01-06,Chart paper,Art & Craft,8.526725472495421
+2026-01-07,Chart paper,Art & Craft,9.022819930416643
+2026-01-08,Chart paper,Art & Craft,8.75113616046773
+2026-01-09,Chart paper,Art & Craft,8.315268994589449
+2026-01-10,Chart paper,Art & Craft,9.054747356065889
+2026-01-11,Chart paper,Art & Craft,4.002874157092907
+2026-01-12,Chart paper,Art & Craft,9.05932869077334
+2026-01-13,Chart paper,Art & Craft,8.133095189847577
+2026-01-14,Chart paper,Art & Craft,8.610090656698748
+2026-01-15,Chart paper,Art & Craft,8.158914148677676
+2026-01-16,Chart paper,Art & Craft,8.148270940633687
+2026-01-17,Chart paper,Art & Craft,8.676512264134157
+2026-01-18,Chart paper,Art & Craft,4.073250915750916
+2026-01-19,Chart paper,Art & Craft,8.732334837170743
+2026-01-20,Chart paper,Art & Craft,8.285662018007539
+2026-01-21,Chart paper,Art & Craft,8.05996311319399
+2026-01-22,Chart paper,Art & Craft,8.088602922496587
+2026-01-23,Chart paper,Art & Craft,7.8908854378238455
+2026-01-24,Chart paper,Art & Craft,8.396732044840821
+2026-01-25,Chart paper,Art & Craft,4.068521478521479
+2026-01-26,Chart paper,Art & Craft,8.653951942800065
+2026-01-27,Chart paper,Art & Craft,8.372969191890167
+2026-01-28,Chart paper,Art & Craft,8.406686118123258
+2026-01-29,Chart paper,Art & Craft,8.468557535660945
+2026-01-30,Chart paper,Art & Craft,8.274826463607702
+2026-01-01,Colour paper pack,Art & Craft,4.8668005967501315
+2026-01-02,Colour paper pack,Art & Craft,5.096247972425863
+2026-01-03,Colour paper pack,Art & Craft,6.387221663943608
+2026-01-04,Colour paper pack,Art & Craft,2.3150727232983597
+2026-01-05,Colour paper pack,Art & Craft,4.652894687625586
+2026-01-06,Colour paper pack,Art & Craft,4.598653488613893
+2026-01-07,Colour paper pack,Art & Craft,4.448108685808282
+2026-01-08,Colour paper pack,Art & Craft,4.831817932863742
+2026-01-09,Colour paper pack,Art & Craft,5.772417768476155
+2026-01-10,Colour paper pack,Art & Craft,6.089113208107813
+2026-01-11,Colour paper pack,Art & Craft,3.087631119763006
+2026-01-12,Colour paper pack,Art & Craft,4.978856301987677
+2026-01-13,Colour paper pack,Art & Craft,5.029955506886525
+2026-01-14,Colour paper pack,Art & Craft,4.778304880663543
+2026-01-15,Colour paper pack,Art & Craft,5.04077211074331
+2026-01-16,Colour paper pack,Art & Craft,5.318074481353548
+2026-01-17,Colour paper pack,Art & Craft,5.635179688062138
+2026-01-18,Colour paper pack,Art & Craft,3.911358121927507
+2026-01-19,Colour paper pack,Art & Craft,5.000028398738919
+2026-01-20,Colour paper pack,Art & Craft,4.800136317910814
+2026-01-21,Colour paper pack,Art & Craft,4.667951927291466
+2026-01-22,Colour paper pack,Art & Craft,4.960116618596745
+2026-01-23,Colour paper pack,Art & Craft,5.623673344473518
+2026-01-24,Colour paper pack,Art & Craft,5.700234832821858
+2026-01-25,Colour paper pack,Art & Craft,3.2042723084354443
+2026-01-26,Colour paper pack,Art & Craft,4.8845157675588045
+2026-01-27,Colour paper pack,Art & Craft,4.848978108321406
+2026-01-28,Colour paper pack,Art & Craft,4.762280431284116
+2026-01-29,Colour paper pack,Art & Craft,4.945618707332632
+2026-01-30,Colour paper pack,Art & Craft,5.355450558050851
+2026-01-01,Crayons (24),Art & Craft,3.541871588579614
+2026-01-02,Crayons (24),Art & Craft,3.461920089196075
+2026-01-03,Crayons (24),Art & Craft,3.767897724555195
+2026-01-04,Crayons (24),Art & Craft,1.7236131801205328
+2026-01-05,Crayons (24),Art & Craft,3.347194662463288
+2026-01-06,Crayons (24),Art & Craft,3.0016025519120246
+2026-01-07,Crayons (24),Art & Craft,3.504985223344415
+2026-01-08,Crayons (24),Art & Craft,3.492401625113632
+2026-01-09,Crayons (24),Art & Craft,3.5396669033237975
+2026-01-10,Crayons (24),Art & Craft,3.67755758346183
+2026-01-11,Crayons (24),Art & Craft,2.1254878246753246
+2026-01-12,Crayons (24),Art & Craft,4.105621846292809
+2026-01-13,Crayons (24),Art & Craft,3.553187916460204
+2026-01-14,Crayons (24),Art & Craft,4.1946270330165065
+2026-01-15,Crayons (24),Art & Craft,4.529884108616882
+2026-01-16,Crayons (24),Art & Craft,3.4196166236957106
+2026-01-17,Crayons (24),Art & Craft,3.4436249642745276
+2026-01-18,Crayons (24),Art & Craft,1.5483348214285717
+2026-01-19,Crayons (24),Art & Craft,3.613964097800084
+2026-01-20,Crayons (24),Art & Craft,3.383037245749912
+2026-01-21,Crayons (24),Art & Craft,3.1662678902751704
+2026-01-22,Crayons (24),Art & Craft,3.5277892630057517
+2026-01-23,Crayons (24),Art & Craft,3.5902459582405273
+2026-01-24,Crayons (24),Art & Craft,3.839213381168335
+2026-01-25,Crayons (24),Art & Craft,1.5038042876241406
+2026-01-26,Crayons (24),Art & Craft,4.010768874120749
+2026-01-27,Crayons (24),Art & Craft,3.384336292518797
+2026-01-28,Crayons (24),Art & Craft,3.283968860764625
+2026-01-29,Crayons (24),Art & Craft,3.014950677618793
+2026-01-30,Crayons (24),Art & Craft,3.6280581805358585
+2026-01-01,Drawing book A4,Art & Craft,2.775272233201546
+2026-01-02,Drawing book A4,Art & Craft,3.527050335252653
+2026-01-03,Drawing book A4,Art & Craft,4.032497082851414
+2026-01-04,Drawing book A4,Art & Craft,1.5097710362554122
+2026-01-05,Drawing book A4,Art & Craft,3.525717311669645
+2026-01-06,Drawing book A4,Art & Craft,3.8269850204986504
+2026-01-07,Drawing book A4,Art & Craft,2.993603081691014
+2026-01-08,Drawing book A4,Art & Craft,3.791573109746692
+2026-01-09,Drawing book A4,Art & Craft,3.2146147954677353
+2026-01-10,Drawing book A4,Art & Craft,3.5388711947059663
+2026-01-11,Drawing book A4,Art & Craft,1.5973033008658013
+2026-01-12,Drawing book A4,Art & Craft,3.878467629425154
+2026-01-13,Drawing book A4,Art & Craft,3.5091043872928096
+2026-01-14,Drawing book A4,Art & Craft,3.007991479088889
+2026-01-15,Drawing book A4,Art & Craft,3.426191734445297
+2026-01-16,Drawing book A4,Art & Craft,3.953511745988796
+2026-01-17,Drawing book A4,Art & Craft,3.664873053825403
+2026-01-18,Drawing book A4,Art & Craft,1.715188216195569
+2026-01-19,Drawing book A4,Art & Craft,3.4281374333473082
+2026-01-20,Drawing book A4,Art & Craft,3.2594952630722327
+2026-01-21,Drawing book A4,Art & Craft,4.098703636733765
+2026-01-22,Drawing book A4,Art & Craft,3.057392785660082
+2026-01-23,Drawing book A4,Art & Craft,3.444581738229803
+2026-01-24,Drawing book A4,Art & Craft,3.4449946942971352
+2026-01-25,Drawing book A4,Art & Craft,1.572839015151515
+2026-01-26,Drawing book A4,Art & Craft,4.384133828230653
+2026-01-27,Drawing book A4,Art & Craft,3.303330711953553
+2026-01-28,Drawing book A4,Art & Craft,3.327596183432773
+2026-01-29,Drawing book A4,Art & Craft,3.38546032458056
+2026-01-30,Drawing book A4,Art & Craft,3.224298752667944
+2026-01-01,Eraser,Pens & Pencils,14.986470612960957
+2026-01-02,Eraser,Pens & Pencils,16.33964094438701
+2026-01-03,Eraser,Pens & Pencils,18.48484477124183
+2026-01-04,Eraser,Pens & Pencils,7.420565476190474
+2026-01-05,Eraser,Pens & Pencils,13.90212238360201
+2026-01-06,Eraser,Pens & Pencils,14.554709460122833
+2026-01-07,Eraser,Pens & Pencils,13.839947790350356
+2026-01-08,Eraser,Pens & Pencils,14.492974232392621
+2026-01-09,Eraser,Pens & Pencils,14.91737417421262
+2026-01-10,Eraser,Pens & Pencils,18.858988095238097
+2026-01-11,Eraser,Pens & Pencils,7.817142857142857
+2026-01-12,Eraser,Pens & Pencils,14.320746747408233
+2026-01-13,Eraser,Pens & Pencils,14.087041701739818
+2026-01-14,Eraser,Pens & Pencils,13.57582846409542
+2026-01-15,Eraser,Pens & Pencils,14.408899624568045
+2026-01-16,Eraser,Pens & Pencils,15.382244373889284
+2026-01-17,Eraser,Pens & Pencils,17.6076225490196
+2026-01-18,Eraser,Pens & Pencils,7.749159226190476
+2026-01-19,Eraser,Pens & Pencils,13.530186120242082
+2026-01-20,Eraser,Pens & Pencils,14.328696861791846
+2026-01-21,Eraser,Pens & Pencils,14.460536988448078
+2026-01-22,Eraser,Pens & Pencils,14.29820675958328
+2026-01-23,Eraser,Pens & Pencils,15.454528158898352
+2026-01-24,Eraser,Pens & Pencils,17.94902281746031
+2026-01-25,Eraser,Pens & Pencils,7.755352182539683
+2026-01-26,Eraser,Pens & Pencils,14.093953827834657
+2026-01-27,Eraser,Pens & Pencils,14.645318233224263
+2026-01-28,Eraser,Pens & Pencils,14.632284627595704
+2026-01-29,Eraser,Pens & Pencils,14.651704862238503
+2026-01-30,Eraser,Pens & Pencils,16.35682645720584
+2026-01-01,Exam pad / clipboard,Exam Supplies,2.2500568726805104
+2026-01-02,Exam pad / clipboard,Exam Supplies,2.6193609431688447
+2026-01-03,Exam pad / clipboard,Exam Supplies,3.041129805749325
+2026-01-04,Exam pad / clipboard,Exam Supplies,1.2012305420274174
+2026-01-05,Exam pad / clipboard,Exam Supplies,2.3898250264173315
+2026-01-06,Exam pad / clipboard,Exam Supplies,2.5087626061879904
+2026-01-07,Exam pad / clipboard,Exam Supplies,2.906272642531306
+2026-01-08,Exam pad / clipboard,Exam Supplies,2.0435416311629124
+2026-01-09,Exam pad / clipboard,Exam Supplies,2.549007978889539
+2026-01-10,Exam pad / clipboard,Exam Supplies,2.6659345600445543
+2026-01-11,Exam pad / clipboard,Exam Supplies,0.8985696717498186
+2026-01-12,Exam pad / clipboard,Exam Supplies,2.256583564533757
+2026-01-13,Exam pad / clipboard,Exam Supplies,1.8517290860052533
+2026-01-14,Exam pad / clipboard,Exam Supplies,1.951495420220794
+2026-01-15,Exam pad / clipboard,Exam Supplies,2.1186256269315473
+2026-01-16,Exam pad / clipboard,Exam Supplies,2.4046426702187613
+2026-01-17,Exam pad / clipboard,Exam Supplies,2.6696002857119203
+2026-01-18,Exam pad / clipboard,Exam Supplies,0.7424822399822399
+2026-01-19,Exam pad / clipboard,Exam Supplies,2.0375750763110245
+2026-01-20,Exam pad / clipboard,Exam Supplies,1.9878055458682813
+2026-01-21,Exam pad / clipboard,Exam Supplies,2.0776452682989137
+2026-01-22,Exam pad / clipboard,Exam Supplies,2.077799498918881
+2026-01-23,Exam pad / clipboard,Exam Supplies,2.523880003259269
+2026-01-24,Exam pad / clipboard,Exam Supplies,2.826339589943519
+2026-01-25,Exam pad / clipboard,Exam Supplies,0.7078109737484736
+2026-01-26,Exam pad / clipboard,Exam Supplies,2.1244650351028724
+2026-01-27,Exam pad / clipboard,Exam Supplies,2.1819071325164354
+2026-01-28,Exam pad / clipboard,Exam Supplies,2.295890963998652
+2026-01-29,Exam pad / clipboard,Exam Supplies,2.079000100282672
+2026-01-30,Exam pad / clipboard,Exam Supplies,2.45549608540517
+2026-01-01,File folder,Office Supplies,5.2548892087427195
+2026-01-02,File folder,Office Supplies,6.063358536999587
+2026-01-03,File folder,Office Supplies,5.613770398613221
+2026-01-04,File folder,Office Supplies,3.983831492330135
+2026-01-05,File folder,Office Supplies,6.254535933356893
+2026-01-06,File folder,Office Supplies,5.552900787430053
+2026-01-07,File folder,Office Supplies,6.032345548551429
+2026-01-08,File folder,Office Supplies,5.784034728367599
+2026-01-09,File folder,Office Supplies,6.5667530702414485
+2026-01-10,File folder,Office Supplies,5.93959135032648
+2026-01-11,File folder,Office Supplies,3.9610123954885
+2026-01-12,File folder,Office Supplies,5.524002003037572
+2026-01-13,File folder,Office Supplies,4.735806684656455
+2026-01-14,File folder,Office Supplies,4.6567393901597836
+2026-01-15,File folder,Office Supplies,5.5502024215497
+2026-01-16,File folder,Office Supplies,5.555800215936645
+2026-01-17,File folder,Office Supplies,5.677764025117275
+2026-01-18,File folder,Office Supplies,4.0842962715389195
+2026-01-19,File folder,Office Supplies,5.330545656543549
+2026-01-20,File folder,Office Supplies,5.284709070475566
+2026-01-21,File folder,Office Supplies,5.259695724682831
+2026-01-22,File folder,Office Supplies,5.644568244350824
+2026-01-23,File folder,Office Supplies,5.841835512676665
+2026-01-24,File folder,Office Supplies,6.406742670879524
+2026-01-25,File folder,Office Supplies,3.5005003156565673
+2026-01-26,File folder,Office Supplies,5.65606181138073
+2026-01-27,File folder,Office Supplies,4.909517830532117
+2026-01-28,File folder,Office Supplies,4.8136927466668284
+2026-01-29,File folder,Office Supplies,5.917042156633466
+2026-01-30,File folder,Office Supplies,5.800866822545705
+2026-01-01,Geometry box,School Kits,2.228195726238663
+2026-01-02,Geometry box,School Kits,1.8697795202596534
+2026-01-03,Geometry box,School Kits,2.063303633552065
+2026-01-04,Geometry box,School Kits,1.0693267497417374
+2026-01-05,Geometry box,School Kits,2.190718590469423
+2026-01-06,Geometry box,School Kits,2.206611789601802
+2026-01-07,Geometry box,School Kits,2.2588079912741685
+2026-01-08,Geometry box,School Kits,2.121615840811507
+2026-01-09,Geometry box,School Kits,2.004623963948853
+2026-01-10,Geometry box,School Kits,2.141135664305912
+2026-01-11,Geometry box,School Kits,0.8812863162655156
+2026-01-12,Geometry box,School Kits,2.149240785187307
+2026-01-13,Geometry box,School Kits,2.1541443389799007
+2026-01-14,Geometry box,School Kits,2.060379490550869
+2026-01-15,Geometry box,School Kits,2.1809013478372936
+2026-01-16,Geometry box,School Kits,1.888557890831743
+2026-01-17,Geometry box,School Kits,1.9954054724681476
+2026-01-18,Geometry box,School Kits,0.7313655885583559
+2026-01-19,Geometry box,School Kits,2.0887855300907288
+2026-01-20,Geometry box,School Kits,2.1204824747823334
+2026-01-21,Geometry box,School Kits,2.1417905642512842
+2026-01-22,Geometry box,School Kits,2.1226005674134436
+2026-01-23,Geometry box,School Kits,1.9692778892525524
+2026-01-24,Geometry box,School Kits,2.1449593275488086
+2026-01-25,Geometry box,School Kits,0.7170956381499868
+2026-01-26,Geometry box,School Kits,2.0920220322884755
+2026-01-27,Geometry box,School Kits,2.0377732472032823
+2026-01-28,Geometry box,School Kits,2.147399973326282
+2026-01-29,Geometry box,School Kits,2.1796088419820654
+2026-01-30,Geometry box,School Kits,2.5384476777958556
+2026-01-01,Glitter & glue kit,Art & Craft,2.1432070992916668
+2026-01-02,Glitter & glue kit,Art & Craft,2.1451349540418625
+2026-01-03,Glitter & glue kit,Art & Craft,2.192450125445633
+2026-01-04,Glitter & glue kit,Art & Craft,0.7191410458366654
+2026-01-05,Glitter & glue kit,Art & Craft,2.0799139619152744
+2026-01-06,Glitter & glue kit,Art & Craft,2.214183406498165
+2026-01-07,Glitter & glue kit,Art & Craft,2.1259704440694334
+2026-01-08,Glitter & glue kit,Art & Craft,2.258541269407186
+2026-01-09,Glitter & glue kit,Art & Craft,2.6315239595853432
+2026-01-10,Glitter & glue kit,Art & Craft,2.634196096603598
+2026-01-11,Glitter & glue kit,Art & Craft,0.9964092723527577
+2026-01-12,Glitter & glue kit,Art & Craft,2.1477331492056377
+2026-01-13,Glitter & glue kit,Art & Craft,2.159927262385959
+2026-01-14,Glitter & glue kit,Art & Craft,2.166178085900083
+2026-01-15,Glitter & glue kit,Art & Craft,2.141095957189422
+2026-01-16,Glitter & glue kit,Art & Craft,1.9802786915372639
+2026-01-17,Glitter & glue kit,Art & Craft,1.9502279600639103
+2026-01-18,Glitter & glue kit,Art & Craft,0.7240812617445483
+2026-01-19,Glitter & glue kit,Art & Craft,1.920742891395281
+2026-01-20,Glitter & glue kit,Art & Craft,2.0265138410472887
+2026-01-21,Glitter & glue kit,Art & Craft,2.0063097712522433
+2026-01-22,Glitter & glue kit,Art & Craft,2.0387305456869056
+2026-01-23,Glitter & glue kit,Art & Craft,1.9822253585171985
+2026-01-24,Glitter & glue kit,Art & Craft,1.9045203542080666
+2026-01-25,Glitter & glue kit,Art & Craft,0.6343186070532255
+2026-01-26,Glitter & glue kit,Art & Craft,1.9346708746318577
+2026-01-27,Glitter & glue kit,Art & Craft,2.105067545443337
+2026-01-28,Glitter & glue kit,Art & Craft,2.0542993311025
+2026-01-29,Glitter & glue kit,Art & Craft,2.2167154373861453
+2026-01-30,Glitter & glue kit,Art & Craft,2.6062861355791833
+2026-01-01,Greeting card,Gifts & Cards,3.4014212433853026
+2026-01-02,Greeting card,Gifts & Cards,2.9761747379679497
+2026-01-03,Greeting card,Gifts & Cards,3.4187490454865235
+2026-01-04,Greeting card,Gifts & Cards,1.0630354766972097
+2026-01-05,Greeting card,Gifts & Cards,3.0955665110633546
+2026-01-06,Greeting card,Gifts & Cards,3.0926222429253674
+2026-01-07,Greeting card,Gifts & Cards,3.25704981545134
+2026-01-08,Greeting card,Gifts & Cards,3.1562920828935335
+2026-01-09,Greeting card,Gifts & Cards,3.6627787043007265
+2026-01-10,Greeting card,Gifts & Cards,4.120944343581277
+2026-01-11,Greeting card,Gifts & Cards,1.6216954139610393
+2026-01-12,Greeting card,Gifts & Cards,3.95418331509333
+2026-01-13,Greeting card,Gifts & Cards,3.4857835213585524
+2026-01-14,Greeting card,Gifts & Cards,3.5968361371127386
+2026-01-15,Greeting card,Gifts & Cards,3.12814781247618
+2026-01-16,Greeting card,Gifts & Cards,3.4816838408883455
+2026-01-17,Greeting card,Gifts & Cards,3.913399583005205
+2026-01-18,Greeting card,Gifts & Cards,2.1291545623494157
+2026-01-19,Greeting card,Gifts & Cards,3.4469920090857316
+2026-01-20,Greeting card,Gifts & Cards,3.4798254801671056
+2026-01-21,Greeting card,Gifts & Cards,3.7312657287461413
+2026-01-22,Greeting card,Gifts & Cards,3.3756385122820114
+2026-01-23,Greeting card,Gifts & Cards,3.341764289888488
+2026-01-24,Greeting card,Gifts & Cards,3.4918009525159888
+2026-01-25,Greeting card,Gifts & Cards,1.9174520063270069
+2026-01-26,Greeting card,Gifts & Cards,3.588464917535975
+2026-01-27,Greeting card,Gifts & Cards,3.494448642958903
+2026-01-28,Greeting card,Gifts & Cards,3.3611700058357705
+2026-01-29,Greeting card,Gifts & Cards,3.4009306178633865
+2026-01-30,Greeting card,Gifts & Cards,3.6461919741309345
+2026-01-01,Highlighter,Exam Supplies,3.0755345049664062
+2026-01-02,Highlighter,Exam Supplies,3.55343090550758
+2026-01-03,Highlighter,Exam Supplies,4.22010979541517
+2026-01-04,Highlighter,Exam Supplies,1.6257180059523813
+2026-01-05,Highlighter,Exam Supplies,3.356611975358734
+2026-01-06,Highlighter,Exam Supplies,3.7133837950589568
+2026-01-07,Highlighter,Exam Supplies,4.594554446500761
+2026-01-08,Highlighter,Exam Supplies,4.418722815382518
+2026-01-09,Highlighter,Exam Supplies,4.923490378170112
+2026-01-10,Highlighter,Exam Supplies,4.981418274736385
+2026-01-11,Highlighter,Exam Supplies,2.014970404480075
+2026-01-12,Highlighter,Exam Supplies,5.048303166155495
+2026-01-13,Highlighter,Exam Supplies,5.030843479618339
+2026-01-14,Highlighter,Exam Supplies,4.82031318030665
+2026-01-15,Highlighter,Exam Supplies,4.916130143558286
+2026-01-16,Highlighter,Exam Supplies,5.1877957664914565
+2026-01-17,Highlighter,Exam Supplies,5.687427787569521
+2026-01-18,Highlighter,Exam Supplies,1.8421402875220103
+2026-01-19,Highlighter,Exam Supplies,4.811084321964137
+2026-01-20,Highlighter,Exam Supplies,4.785057029561072
+2026-01-21,Highlighter,Exam Supplies,5.098497336828379
+2026-01-22,Highlighter,Exam Supplies,5.25263728590693
+2026-01-23,Highlighter,Exam Supplies,5.311436067639266
+2026-01-24,Highlighter,Exam Supplies,5.646490564705568
+2026-01-25,Highlighter,Exam Supplies,2.005994454188677
+2026-01-26,Highlighter,Exam Supplies,5.458894630070827
+2026-01-27,Highlighter,Exam Supplies,5.101007712950528
+2026-01-28,Highlighter,Exam Supplies,4.833224912406494
+2026-01-29,Highlighter,Exam Supplies,5.099144698758129
+2026-01-30,Highlighter,Exam Supplies,5.300035141415891
+2026-01-01,Long register,Notebooks,3.69389928477814
+2026-01-02,Long register,Notebooks,3.279977972219636
+2026-01-03,Long register,Notebooks,3.87777659177872
+2026-01-04,Long register,Notebooks,1.9631476908508154
+2026-01-05,Long register,Notebooks,3.9326201776361196
+2026-01-06,Long register,Notebooks,3.9326505034507577
+2026-01-07,Long register,Notebooks,3.7790389572463843
+2026-01-08,Long register,Notebooks,3.4281625745439177
+2026-01-09,Long register,Notebooks,3.3772374567740853
+2026-01-10,Long register,Notebooks,3.7562988564355395
+2026-01-11,Long register,Notebooks,1.9492786432317686
+2026-01-12,Long register,Notebooks,3.7907559238776303
+2026-01-13,Long register,Notebooks,3.6571922901556375
+2026-01-14,Long register,Notebooks,3.4843131150894004
+2026-01-15,Long register,Notebooks,3.5693524604131937
+2026-01-16,Long register,Notebooks,3.6192079591145663
+2026-01-17,Long register,Notebooks,3.476810563867108
+2026-01-18,Long register,Notebooks,1.9210978396603402
+2026-01-19,Long register,Notebooks,3.704051627725627
+2026-01-20,Long register,Notebooks,3.553189546448162
+2026-01-21,Long register,Notebooks,3.529286780396471
+2026-01-22,Long register,Notebooks,3.7377272284886267
+2026-01-23,Long register,Notebooks,3.4969345336153355
+2026-01-24,Long register,Notebooks,3.9119678585135715
+2026-01-25,Long register,Notebooks,1.9723292384698639
+2026-01-26,Long register,Notebooks,3.7821621208666896
+2026-01-27,Long register,Notebooks,3.4569697802306707
+2026-01-28,Long register,Notebooks,3.634691639695957
+2026-01-29,Long register,Notebooks,3.2998568328578033
+2026-01-30,Long register,Notebooks,3.4539144027956796
+2026-01-01,Notebook 100 pages,Notebooks,14.82080618433715
+2026-01-02,Notebook 100 pages,Notebooks,16.234814205115093
+2026-01-03,Notebook 100 pages,Notebooks,18.247814360119047
+2026-01-04,Notebook 100 pages,Notebooks,8.076459686147185
+2026-01-05,Notebook 100 pages,Notebooks,14.990204877731838
+2026-01-06,Notebook 100 pages,Notebooks,16.242353024237794
+2026-01-07,Notebook 100 pages,Notebooks,13.569745748349234
+2026-01-08,Notebook 100 pages,Notebooks,15.099301980715783
+2026-01-09,Notebook 100 pages,Notebooks,15.576629755526687
+2026-01-10,Notebook 100 pages,Notebooks,18.307373511904764
+2026-01-11,Notebook 100 pages,Notebooks,8.929164186507936
+2026-01-12,Notebook 100 pages,Notebooks,14.639164596846845
+2026-01-13,Notebook 100 pages,Notebooks,14.265134552363804
+2026-01-14,Notebook 100 pages,Notebooks,14.557494141052194
+2026-01-15,Notebook 100 pages,Notebooks,15.365431343322502
+2026-01-16,Notebook 100 pages,Notebooks,17.633437232727136
+2026-01-17,Notebook 100 pages,Notebooks,19.494017857142858
+2026-01-18,Notebook 100 pages,Notebooks,7.611488095238094
+2026-01-19,Notebook 100 pages,Notebooks,17.54357392885722
+2026-01-20,Notebook 100 pages,Notebooks,17.401796976991925
+2026-01-21,Notebook 100 pages,Notebooks,17.404494101937598
+2026-01-22,Notebook 100 pages,Notebooks,18.089870850181402
+2026-01-23,Notebook 100 pages,Notebooks,18.825317455025264
+2026-01-24,Notebook 100 pages,Notebooks,20.32115327380952
+2026-01-25,Notebook 100 pages,Notebooks,9.68063988095238
+2026-01-26,Notebook 100 pages,Notebooks,17.463954695393635
+2026-01-27,Notebook 100 pages,Notebooks,18.360285747119963
+2026-01-28,Notebook 100 pages,Notebooks,17.396610056311154
+2026-01-29,Notebook 100 pages,Notebooks,18.49629214047591
+2026-01-30,Notebook 100 pages,Notebooks,18.41093269128878
+2026-01-01,Notebook 200 pages,Notebooks,8.481166776723018
+2026-01-02,Notebook 200 pages,Notebooks,8.85975786836331
+2026-01-03,Notebook 200 pages,Notebooks,9.296519961003721
+2026-01-04,Notebook 200 pages,Notebooks,4.221969246031746
+2026-01-05,Notebook 200 pages,Notebooks,8.612406896704735
+2026-01-06,Notebook 200 pages,Notebooks,8.713412459134467
+2026-01-07,Notebook 200 pages,Notebooks,8.417034789507348
+2026-01-08,Notebook 200 pages,Notebooks,7.9370136607470725
+2026-01-09,Notebook 200 pages,Notebooks,8.43450368015107
+2026-01-10,Notebook 200 pages,Notebooks,9.079217927165477
+2026-01-11,Notebook 200 pages,Notebooks,4.37028273809524
+2026-01-12,Notebook 200 pages,Notebooks,9.057674551665768
+2026-01-13,Notebook 200 pages,Notebooks,8.713603424021716
+2026-01-14,Notebook 200 pages,Notebooks,8.782027832230611
+2026-01-15,Notebook 200 pages,Notebooks,8.44049109996101
+2026-01-16,Notebook 200 pages,Notebooks,8.637918752238825
+2026-01-17,Notebook 200 pages,Notebooks,9.065125437531622
+2026-01-18,Notebook 200 pages,Notebooks,4.457185019841271
+2026-01-19,Notebook 200 pages,Notebooks,8.678338433707477
+2026-01-20,Notebook 200 pages,Notebooks,8.65589632762953
+2026-01-21,Notebook 200 pages,Notebooks,8.214117630640999
+2026-01-22,Notebook 200 pages,Notebooks,8.606573394061677
+2026-01-23,Notebook 200 pages,Notebooks,8.297728661193386
+2026-01-24,Notebook 200 pages,Notebooks,8.923519937394666
+2026-01-25,Notebook 200 pages,Notebooks,4.291822916666667
+2026-01-26,Notebook 200 pages,Notebooks,8.857058071499393
+2026-01-27,Notebook 200 pages,Notebooks,8.711798032542871
+2026-01-28,Notebook 200 pages,Notebooks,8.727806768008806
+2026-01-29,Notebook 200 pages,Notebooks,8.528867542134593
+2026-01-30,Notebook 200 pages,Notebooks,8.478527085654727
+2026-01-01,Pencil box (10),Pens & Pencils,4.27367544061075
+2026-01-02,Pencil box (10),Pens & Pencils,5.234476900222534
+2026-01-03,Pencil box (10),Pens & Pencils,6.045004081931953
+2026-01-04,Pencil box (10),Pens & Pencils,2.3629708241992446
+2026-01-05,Pencil box (10),Pens & Pencils,5.584176680517786
+2026-01-06,Pencil box (10),Pens & Pencils,5.814331575321478
+2026-01-07,Pencil box (10),Pens & Pencils,4.875151713838145
+2026-01-08,Pencil box (10),Pens & Pencils,5.750904825861421
+2026-01-09,Pencil box (10),Pens & Pencils,5.411214659223615
+2026-01-10,Pencil box (10),Pens & Pencils,6.126158436915536
+2026-01-11,Pencil box (10),Pens & Pencils,2.469571256038647
+2026-01-12,Pencil box (10),Pens & Pencils,4.707989801221201
+2026-01-13,Pencil box (10),Pens & Pencils,4.843320041725684
+2026-01-14,Pencil box (10),Pens & Pencils,4.881851018872812
+2026-01-15,Pencil box (10),Pens & Pencils,5.028381472531307
+2026-01-16,Pencil box (10),Pens & Pencils,5.671268741053324
+2026-01-17,Pencil box (10),Pens & Pencils,5.730531939483275
+2026-01-18,Pencil box (10),Pens & Pencils,2.810822046061948
+2026-01-19,Pencil box (10),Pens & Pencils,5.331742789871694
+2026-01-20,Pencil box (10),Pens & Pencils,5.214585019900313
+2026-01-21,Pencil box (10),Pens & Pencils,4.822558781379762
+2026-01-22,Pencil box (10),Pens & Pencils,5.216474261596786
+2026-01-23,Pencil box (10),Pens & Pencils,5.182970711607563
+2026-01-24,Pencil box (10),Pens & Pencils,6.117806789413157
+2026-01-25,Pencil box (10),Pens & Pencils,3.608614037057065
+2026-01-26,Pencil box (10),Pens & Pencils,5.102987249451217
+2026-01-27,Pencil box (10),Pens & Pencils,5.005034460797113
+2026-01-28,Pencil box (10),Pens & Pencils,4.822063285115318
+2026-01-29,Pencil box (10),Pens & Pencils,5.178250412857396
+2026-01-30,Pencil box (10),Pens & Pencils,5.778521994187345
+2026-01-01,School bag,School Kits,0.8762098332193723
+2026-01-02,School bag,School Kits,0.8284800840452832
+2026-01-03,School bag,School Kits,0.9418187959790778
+2026-01-04,School bag,School Kits,0.45469591609198823
+2026-01-05,School bag,School Kits,0.7985873419698905
+2026-01-06,School bag,School Kits,0.7786283829128832
+2026-01-07,School bag,School Kits,0.7201696035720213
+2026-01-08,School bag,School Kits,0.8310987148436789
+2026-01-09,School bag,School Kits,0.7524439408547776
+2026-01-10,School bag,School Kits,0.768557699926728
+2026-01-11,School bag,School Kits,0.29679527506634723
+2026-01-12,School bag,School Kits,0.7746076965621922
+2026-01-13,School bag,School Kits,0.873269939909183
+2026-01-14,School bag,School Kits,0.690445914920127
+2026-01-15,School bag,School Kits,0.7067723856082676
+2026-01-16,School bag,School Kits,0.7257361917699676
+2026-01-17,School bag,School Kits,0.7521451673458749
+2026-01-18,School bag,School Kits,0.34647083119125677
+2026-01-19,School bag,School Kits,0.7545404672506701
+2026-01-20,School bag,School Kits,0.8563654326652059
+2026-01-21,School bag,School Kits,0.6798427541097181
+2026-01-22,School bag,School Kits,0.6857684927940926
+2026-01-23,School bag,School Kits,0.7038211739100956
+2026-01-24,School bag,School Kits,0.7442968256656993
+2026-01-25,School bag,School Kits,0.31407200070354546
+2026-01-26,School bag,School Kits,0.6749238706334105
+2026-01-27,School bag,School Kits,0.7866230294226189
+2026-01-28,School bag,School Kits,0.6208940386780762
+2026-01-29,School bag,School Kits,0.6739245441797658
+2026-01-30,School bag,School Kits,0.6929100185803583
+2026-01-01,Sharpener,Pens & Pencils,10.850195314557457
+2026-01-02,Sharpener,Pens & Pencils,11.2409573498397
+2026-01-03,Sharpener,Pens & Pencils,12.217360297944314
+2026-01-04,Sharpener,Pens & Pencils,4.441398809523809
+2026-01-05,Sharpener,Pens & Pencils,8.19424431390491
+2026-01-06,Sharpener,Pens & Pencils,9.158635621776682
+2026-01-07,Sharpener,Pens & Pencils,8.884423906308172
+2026-01-08,Sharpener,Pens & Pencils,10.849354778284845
+2026-01-09,Sharpener,Pens & Pencils,11.85760090385929
+2026-01-10,Sharpener,Pens & Pencils,12.794203510701784
+2026-01-11,Sharpener,Pens & Pencils,4.508181358571983
+2026-01-12,Sharpener,Pens & Pencils,9.963165950724012
+2026-01-13,Sharpener,Pens & Pencils,10.12063099710662
+2026-01-14,Sharpener,Pens & Pencils,10.736478192314232
+2026-01-15,Sharpener,Pens & Pencils,11.415548197112166
+2026-01-16,Sharpener,Pens & Pencils,12.254300013779787
+2026-01-17,Sharpener,Pens & Pencils,12.921614509754388
+2026-01-18,Sharpener,Pens & Pencils,5.874765406162466
+2026-01-19,Sharpener,Pens & Pencils,11.605755876205686
+2026-01-20,Sharpener,Pens & Pencils,11.36443738743964
+2026-01-21,Sharpener,Pens & Pencils,11.293353262358483
+2026-01-22,Sharpener,Pens & Pencils,11.786996912082419
+2026-01-23,Sharpener,Pens & Pencils,12.665481552613649
+2026-01-24,Sharpener,Pens & Pencils,13.078135241235609
+2026-01-25,Sharpener,Pens & Pencils,6.131904761904762
+2026-01-26,Sharpener,Pens & Pencils,11.724993172467553
+2026-01-27,Sharpener,Pens & Pencils,11.67965202962224
+2026-01-28,Sharpener,Pens & Pencils,12.070792850199803
+2026-01-29,Sharpener,Pens & Pencils,11.715816316275241
+2026-01-30,Sharpener,Pens & Pencils,12.881159834931395
+2026-01-01,Stapler,Office Supplies,0.7492801140848389
+2026-01-02,Stapler,Office Supplies,0.7136858780414422
+2026-01-03,Stapler,Office Supplies,0.7519832247681384
+2026-01-04,Stapler,Office Supplies,0.5046123899987556
+2026-01-05,Stapler,Office Supplies,0.7336415039337504
+2026-01-06,Stapler,Office Supplies,0.7749261814815026
+2026-01-07,Stapler,Office Supplies,0.7434872656094925
+2026-01-08,Stapler,Office Supplies,0.7365302476855974
+2026-01-09,Stapler,Office Supplies,0.7599066651281666
+2026-01-10,Stapler,Office Supplies,0.8242228663204433
+2026-01-11,Stapler,Office Supplies,0.5034489137180918
+2026-01-12,Stapler,Office Supplies,0.9251792910376858
+2026-01-13,Stapler,Office Supplies,0.8782474812393939
+2026-01-14,Stapler,Office Supplies,0.7586652214760381
+2026-01-15,Stapler,Office Supplies,0.839849113174953
+2026-01-16,Stapler,Office Supplies,0.7706696323839227
+2026-01-17,Stapler,Office Supplies,0.805755100904842
+2026-01-18,Stapler,Office Supplies,0.48160418292804846
+2026-01-19,Stapler,Office Supplies,0.9123444387401134
+2026-01-20,Stapler,Office Supplies,0.9921454614256504
+2026-01-21,Stapler,Office Supplies,0.7607769581021685
+2026-01-22,Stapler,Office Supplies,0.7227255928978311
+2026-01-23,Stapler,Office Supplies,0.7462540799730715
+2026-01-24,Stapler,Office Supplies,0.7630631264030237
+2026-01-25,Stapler,Office Supplies,0.4548239637022357
+2026-01-26,Stapler,Office Supplies,0.7996533829267194
+2026-01-27,Stapler,Office Supplies,0.8525781206398833
+2026-01-28,Stapler,Office Supplies,0.7237864940220864
+2026-01-29,Stapler,Office Supplies,0.7407648423993362
+2026-01-30,Stapler,Office Supplies,0.7133808302558212
+2026-01-01,Sticky notes,Office Supplies,2.313716903839395
+2026-01-02,Sticky notes,Office Supplies,2.3115987246636394
+2026-01-03,Sticky notes,Office Supplies,2.518021885928095
+2026-01-04,Sticky notes,Office Supplies,0.6989024889888565
+2026-01-05,Sticky notes,Office Supplies,2.3026686418359645
+2026-01-06,Sticky notes,Office Supplies,2.2338766060813735
+2026-01-07,Sticky notes,Office Supplies,2.326219498562678
+2026-01-08,Sticky notes,Office Supplies,2.4037126499525177
+2026-01-09,Sticky notes,Office Supplies,2.502154034957522
+2026-01-10,Sticky notes,Office Supplies,2.4319485557973506
+2026-01-11,Sticky notes,Office Supplies,0.8715866328212366
+2026-01-12,Sticky notes,Office Supplies,2.1472334570576463
+2026-01-13,Sticky notes,Office Supplies,2.274788075497658
+2026-01-14,Sticky notes,Office Supplies,2.167294638564873
+2026-01-15,Sticky notes,Office Supplies,2.2371538533526705
+2026-01-16,Sticky notes,Office Supplies,2.4165379179168993
+2026-01-17,Sticky notes,Office Supplies,2.477136581352231
+2026-01-18,Sticky notes,Office Supplies,0.9446327186798223
+2026-01-19,Sticky notes,Office Supplies,2.264905348757227
+2026-01-20,Sticky notes,Office Supplies,2.241539156059438
+2026-01-21,Sticky notes,Office Supplies,2.3104118542973966
+2026-01-22,Sticky notes,Office Supplies,2.123503142175818
+2026-01-23,Sticky notes,Office Supplies,2.2419148950712136
+2026-01-24,Sticky notes,Office Supplies,2.4215032163078325
+2026-01-25,Sticky notes,Office Supplies,0.9748985986332022
+2026-01-26,Sticky notes,Office Supplies,2.2954367829720885
+2026-01-27,Sticky notes,Office Supplies,2.120350689429753
+2026-01-28,Sticky notes,Office Supplies,1.9051327065682429
+2026-01-29,Sticky notes,Office Supplies,2.1888426198852033
+2026-01-30,Sticky notes,Office Supplies,2.3785617220101813
+2026-01-01,Water colours set,Art & Craft,2.254505376383335
+2026-01-02,Water colours set,Art & Craft,1.8925407989419376
+2026-01-03,Water colours set,Art & Craft,2.0148008735884364
+2026-01-04,Water colours set,Art & Craft,0.9892356206307028
+2026-01-05,Water colours set,Art & Craft,2.046088577194589
+2026-01-06,Water colours set,Art & Craft,2.2541445516026135
+2026-01-07,Water colours set,Art & Craft,1.9744791520241904
+2026-01-08,Water colours set,Art & Craft,2.1044399205419615
+2026-01-09,Water colours set,Art & Craft,2.642622636300554
+2026-01-10,Water colours set,Art & Craft,2.4040223988693485
+2026-01-11,Water colours set,Art & Craft,0.6436341585362345
+2026-01-12,Water colours set,Art & Craft,2.170525697175256
+2026-01-13,Water colours set,Art & Craft,2.096540791860241
+2026-01-14,Water colours set,Art & Craft,2.1433211089378723
+2026-01-15,Water colours set,Art & Craft,2.153883766450742
+2026-01-16,Water colours set,Art & Craft,2.1808253265200053
+2026-01-17,Water colours set,Art & Craft,2.3570132584883847
+2026-01-18,Water colours set,Art & Craft,0.6563677443948204
+2026-01-19,Water colours set,Art & Craft,2.1759397350940244
+2026-01-20,Water colours set,Art & Craft,2.0769290941104948
+2026-01-21,Water colours set,Art & Craft,2.0804858156487724
+2026-01-22,Water colours set,Art & Craft,2.1433263691503486
+2026-01-23,Water colours set,Art & Craft,2.107871636141927
+2026-01-24,Water colours set,Art & Craft,2.2614355393717136
+2026-01-25,Water colours set,Art & Craft,0.6459672379718955
+2026-01-26,Water colours set,Art & Craft,2.064081715009789
+2026-01-27,Water colours set,Art & Craft,1.970309070320167
+2026-01-28,Water colours set,Art & Craft,2.059667882834829
+2026-01-29,Water colours set,Art & Craft,2.091698874302101
+2026-01-30,Water colours set,Art & Craft,2.5517412092023797

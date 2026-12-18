@@ -1,0 +1,3 @@
+Policy,Holding_Cost_INR,Stockout_Cost_INR,Ordering_Cost_INR,Total_Cost_INR,Orders_Placed,Lost_Units,Ending_Inventory
+Fixed reorder point,893.1819178082192,7205.0,20100.0,28198.18191780822,804,1098.0,1303.0
+Forecast-based,846.1956164383562,4629.0,20525.0,26000.195616438356,821,529.0,1181.0

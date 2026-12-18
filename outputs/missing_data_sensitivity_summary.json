@@ -1,0 +1,26 @@
+{
+  "test_start": "2025-10-03",
+  "test_end": "2025-12-31",
+  "treatment_a_training_rows": 10325,
+  "treatment_b_training_rows": 4438,
+  "treatment_a_eligible_test_rows": 1525,
+  "treatment_b_eligible_test_rows": 670,
+  "common_test_rows": 670,
+  "treatment_a_test_coverage_percent": 43.93,
+  "treatment_b_test_coverage_percent": 100.0,
+  "comparison_method": "Both Random Forest models are evaluated on identical product-date test observations.",
+  "results": [
+    {
+      "Treatment": "A - Product gaps assumed zero",
+      "MAE": 3.0075293139365256,
+      "RMSE": 4.130490411123844,
+      "WAPE_percent": 23.784757322208122
+    },
+    {
+      "Treatment": "B - Product gaps remain unknown",
+      "MAE": 3.043336370244467,
+      "RMSE": 4.169679880590456,
+      "WAPE_percent": 24.067933995087262
+    }
+  ]
+}

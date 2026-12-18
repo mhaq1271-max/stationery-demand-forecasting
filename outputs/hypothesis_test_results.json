@@ -1,0 +1,17 @@
+{
+    "hypothesis": "H1: Random Forest has lower product-level MAE than seasonal naive.",
+    "null_hypothesis": "Random Forest does not have lower product-level MAE.",
+    "alternative_hypothesis": "Random Forest has lower product-level MAE.",
+    "test": "One-sided paired Wilcoxon signed-rank test",
+    "significance_level": 0.05,
+    "products_compared": 25,
+    "median_seasonal_naive_product_mae": 2.5675675675675675,
+    "median_random_forest_product_mae": 1.8538943864271116,
+    "products_where_random_forest_is_better": 23,
+    "products_where_random_forest_is_worse": 2,
+    "wilcoxon_statistic": 322.0,
+    "p_value": 1.4901161193847656e-07,
+    "decision": "Reject H0",
+    "conclusion": "Evidence supports lower product-level MAE for Random Forest.",
+    "data_scope": "Synthetic stationery dataset; five rolling-origin evaluation folds."
+}

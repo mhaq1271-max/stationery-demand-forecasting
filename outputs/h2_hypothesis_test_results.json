@@ -1,0 +1,29 @@
+{
+    "hypothesis": "Calendar features reduce product-level MAE.",
+    "null_hypothesis": "Calendar features do not reduce product-level MAE.",
+    "alternative_hypothesis": "Calendar features reduce product-level MAE.",
+    "test": "One-sided paired Wilcoxon signed-rank test",
+    "significance_level": 0.05,
+    "products_compared": 25,
+    "folds": 5,
+    "forecast_days_per_fold": 30,
+    "calendar_features_removed_in_ablation": [
+        "Month",
+        "DayOfWeek",
+        "IsWeekend",
+        "IsSchoolSession",
+        "IsExamSeason",
+        "IsDiwaliSeasonProxy",
+        "IsSummerSlowSeason"
+    ],
+    "median_mae_with_calendar": 1.8538943864271116,
+    "median_mae_without_calendar": 1.952270013608271,
+    "products_where_calendar_model_is_better": 22,
+    "products_where_calendar_model_is_worse": 3,
+    "wilcoxon_statistic": 298.0,
+    "p_value": 3.74913215637207e-05,
+    "decision": "Reject H0",
+    "conclusion": "Evidence supports lower product-level MAE when calendar features are included.",
+    "data_scope": "Synthetic stationery dataset; five rolling-origin folds.",
+    "caution": "The Diwali feature is a broad October-November seasonal proxy, not an exact festival-date indicator. Product-level comparisons may share common time-related influences."
+}

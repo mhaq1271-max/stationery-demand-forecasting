@@ -1,0 +1,3 @@
+Model,MAE,RMSE
+Seasonal naive baseline (7-day lag),2.7298360655737706,4.0510674569776794
+Random Forest Regressor,2.1109010624507163,3.0987037629182916

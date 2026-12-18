@@ -1,0 +1,37 @@
+{
+  "original_rows": 15887,
+  "cleaned_rows": 15887,
+  "incomplete_rows_excluded": 0,
+  "exact_duplicate_rows_removed": 0,
+  "duplicate_product_date_records": 0,
+  "invalid_value_counts": {
+    "nonpositive_or_noninteger_quantity": 0,
+    "nonpositive_price_or_cost": 0,
+    "negative_revenue": 0,
+    "revenue_calculation_mismatch": 0
+  },
+  "weekday_mismatches": 0,
+  "date_start": "2024-01-01",
+  "date_end": "2025-12-31",
+  "expected_calendar_days": 731,
+  "recorded_calendar_days": 723,
+  "missing_calendar_days": 8,
+  "missing_dates": [
+    "2024-01-26",
+    "2024-03-25",
+    "2024-08-15",
+    "2024-11-02",
+    "2025-01-26",
+    "2025-03-14",
+    "2025-08-15",
+    "2025-10-22"
+  ],
+  "number_of_products": 25,
+  "number_of_categories": 7,
+  "expected_product_date_combinations": 18275,
+  "recorded_product_date_combinations": 15887,
+  "absent_product_date_combinations": 2388,
+  "coverage_percentage": 86.93,
+  "missing_date_policy": "Entirely missing calendar dates are unknown and are not converted to zero-demand observations.",
+  "product_gap_policy": "Product-level gaps on dates with other recorded sales require an explicit modelling assumption and sensitivity analysis."
+}

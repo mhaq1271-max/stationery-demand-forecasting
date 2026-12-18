@@ -1,0 +1,35 @@
+{
+    "Hypothesis": "Forecast-based restocking has lower simulated total inventory cost than a fixed reorder-point policy.",
+    "Null_Hypothesis": "Forecast-based restocking does not have lower simulated total cost.",
+    "Alternative_Hypothesis": "Forecast-based restocking has lower simulated total cost.",
+    "Alpha": 0.05,
+    "Test": "Paired Wilcoxon signed-rank test",
+    "Alternative": "Fixed policy cost greater than forecast policy cost",
+    "Complete_Folds_Used": [
+        2,
+        4,
+        5
+    ],
+    "Products_Compared": 25,
+    "Mean_Fixed_Cost_Per_Product_INR": 375.9757589041096,
+    "Mean_Forecast_Cost_Per_Product_INR": 346.66927488584474,
+    "Sum_Fixed_Product_Average_Costs_INR": 9399.39397260274,
+    "Sum_Forecast_Product_Average_Costs_INR": 8666.731872146118,
+    "Percentage_Cost_Reduction": 7.794780201704264,
+    "Wilcoxon_Statistic": 153.0,
+    "P_Value": 0.6042620241641998,
+    "Decision": "Fail to reject H0",
+    "Assumptions": {
+        "Lead_Time_Days": 7,
+        "Daily_Review": true,
+        "Service_Level_Z": 1.645,
+        "Annual_Holding_Rate": 0.2,
+        "Ordering_Cost_INR": 25.0,
+        "Stockout_Cost": "Estimated lost gross margin",
+        "Initial_Inventory": "Same fixed-policy order-up-to quantity for both policies",
+        "Missing_Product_Rows": "Zero demand on recorded dates under the primary treatment",
+        "Fully_Missing_Dates": "Excluded by using only complete test folds",
+        "Terminal_Inventory": "Reported but no terminal salvage or disposal value assumed"
+    },
+    "Interpretation_Limit": "This is an assumption-based simulation on synthetic data, not evidence of actual store savings."
+}

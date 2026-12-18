@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.DS_Store
+.streamlit/secrets.toml
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+.env
+.env.*
+*.bak
+.DS_Store
+
+.env
+.env.*
+*.bak
+.DS_Store

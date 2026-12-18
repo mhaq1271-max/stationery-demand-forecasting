@@ -1,0 +1,17 @@
+{
+    "dataset": "UCI Online Retail II",
+    "country_scope": "United Kingdom",
+    "selection_cutoff": "2010-12-31",
+    "minimum_active_dates": 240,
+    "selected_products": 125,
+    "evaluation_start": "2011-07-13",
+    "evaluation_end": "2011-12-09",
+    "forecast_horizon_days": 30,
+    "folds": 5,
+    "daily_panel_rows": 92375,
+    "product_day_panel_cells_filled_with_zero": 31461,
+    "zero_treatment": "Product-day panel cells without transaction records are treated as zero recorded sales. This does not confirm product availability, store opening status, or absence of unmet demand.",
+    "recursive_forecasting": true,
+    "future_actuals_used_as_forecast_inputs": false,
+    "scored_observations": 18750
+}
